@@ -1,0 +1,68 @@
+@media (max-width: 480px) {
+  body {
+    background-image: url("images/bg-pattern-top-mobile.svg");
+    background-image: url("images/bg-pattern-bottom-mobile.svg");
+    padding: 40px 20px;
+
+  }
+
+  .head {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+
+  }
+
+  .servies h1 {
+    font-size: 1.9rem;
+    text-align: center;
+    align-items: center;
+    margin-bottom: 22px;
+    padding-left: 82px;
+  }
+
+  .servies p {
+    color: #6e5e7f;
+    font-size: .9rem;
+    text-align: center;
+    padding: 0 60px;
+
+  }
+
+  .Reviews-stars {
+
+    width: 390px;
+    left: 18px;
+    text-align: center;
+    padding: 0 auto;
+
+  }
+
+  .Guru-stars {
+    width: 390px;
+    left: 18px;
+    text-align: center;
+  }
+
+  span {
+    color: #4c1768;
+    font-weight: 700;
+    padding-left: 10px;
+    font-size: .9rem;
+  }
+
+  .Besttech-stars {
+    width: 390px;
+    left: 18px;
+    text-align: center;
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    justify-content: center;
+    align-items: center;
+  }
+}

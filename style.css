@@ -1,0 +1,175 @@
+@import url("https://fonts.google.com/specimen/League+Spartan");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "League Spartan";
+    background-color: hsl(300, 24%, 96%);
+    background-image: url("images/bg-pattern-top-desktop.svg");
+    background-image: url("images/bg-pattern-bottom-desktop.svg");
+    padding: 40px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    max-width: 1110px;
+    margin: auto 0;
+}
+
+.card-section {
+
+    padding: 24px;
+
+}
+
+.head {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 190px;
+
+}
+
+.servies {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.servies h1 {
+    font-size: 2.3rem;
+    text-align: start;
+    color: hsl(300, 43%, 22%);
+    width: 290px;
+    height: auto;
+    margin-bottom: 22px;
+}
+
+.servies p {
+    color: #6e5e7f;
+    font-size: 1.1rem;
+    width: 420px;
+}
+
+.right-side {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.Reviews-stars {
+    background-color: #f1e9fb;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    position: relative;
+    left: 100px;
+}
+
+span {
+    color: hsl(300, 43%, 22%);
+    font-weight: 700;
+    padding-left: 55px;
+    font-size: .9rem;
+}
+
+.Guru-stars {
+    background-color: #f1e9fb;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    position: relative;
+    left: 150px;
+}
+
+.Besttech-stars {
+    background-color: #f1e9fb;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    position: relative;
+    left: 200px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+
+}
+
+.Colton-smith {
+    display: block;
+    flex-direction: column;
+    background-color: hsl(300, 43%, 22%);
+    color: white;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 350px;
+    text-align: left;
+    position: relative;
+    bottom: 100px;
+}
+
+.colton-image {
+    border-radius: 50%;
+    width: 13%;
+    display: block;
+    position: absolute;
+    top: 18px;
+}
+
+.user-info {
+    text-align: left;
+    padding-left: 70px;
+    align-items: center;
+    margin-bottom: .7rem;
+    margin-right: 16px;
+}
+
+h3 {
+    color: white;
+    font-size: 1rem;
+    font-weight: 200;
+}
+
+h4 {
+    color: #c24a4a;
+    font-size: 1rem;
+    font-weight: 200;
+}
+
+p {
+    font-size: .8rem;
+    color: white;
+    line-height: 1.4rem;
+}
+
+.irene-roberts {
+    display: block;
+    flex-direction: column;
+    background-color: hsl(300, 43%, 22%);
+    color: white;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 350px;
+    text-align: left;
+    position: relative;
+    bottom: 80px;
+}
+
+.anne-wallace {
+    display: block;
+    flex-direction: column;
+    background-color: hsl(300, 43%, 22%);
+    color: white;
+    border-radius: 10px;
+    padding: 25px;
+    max-width: 350px;
+    text-align: left;
+    position: relative;
+    bottom: 60px;
+}
